@@ -1,0 +1,18 @@
+# 원본 주소(http://www.gridax.co.kr/...)  저장 위치
+images/product-1775712436149-w8h8su.png  assets/images/logo.png
+images/product-1775710683691-v3c9o5.jpg  assets/images/product-si.jpg
+images/product-1775710700150-dvkf8h.jpg  assets/images/product-maintenance.jpg
+images/product-1775711337136-9ihu68.png  assets/images/product-dx.png
+images/product-1775711100605-gybylm.png  assets/images/product-ai.png
+images/product-1775711386439-j9vegr.jpg  assets/images/product-consulting.jpg
+images/product-1775711760508-kqxawq.gif  assets/images/partner-kolonbenit.gif
+images/product-1775711763261-0npwam.png  assets/images/partner-vinefactory.png
+images/product-1775711964334-hknrob.png  assets/images/partner-asini.png
+images/product-1775711773682-v4h6ez.png  assets/images/partner-chaewool.png
+images/product-1775711779014-031yum.png  assets/images/partner-zungwon.png
+images/product-1775711781396-oij8ps.png  assets/images/partner-gimcheon.png
+images/product-1775711785013-nwxfg3.png  assets/images/partner-pohang.png
+images/product-1775711790617-nfmdo8.png  assets/images/partner-khug.png
+images/product-1775711793797-n41rd0.svg  assets/images/partner-koreha.svg
+images/product-1775712623466-0r2hd8.png  assets/images/map.png
+video-1775708157668-rxn0r2.mp4           assets/video/main.mp4
