@@ -12,15 +12,10 @@
 | `js/main.js` | 메뉴 이동, 모바일 메뉴, PRODUCT 탭, 이미지 확대, 상담신청 폼 |
 | `assets/` | 로고 · 제품 이미지 · 파트너 로고 · 약도 · 메인 배경 영상 |
 
-## 이미지 · 영상 가져오기
+## 이미지 · 영상
 
-이미지와 영상은 기존 사이트에서 내려받아 `assets/` 에 넣습니다. 아래 중 하나로 실행하세요.
-
-- **GitHub에서**: 저장소의 **Actions** 탭 → *Fetch assets from gridax.co.kr* → **Run workflow**
-- **Windows PC에서**: PowerShell에서 `./scripts/fetch-assets.ps1`
-- **Mac / Linux에서**: `./scripts/fetch-assets.sh`
-
-파일 목록과 저장 위치는 `scripts/assets.txt` 에 있습니다.
+`assets/` 에 기존 사이트의 이미지와 영상이 들어 있습니다. 다시 받아야 할 때는 한국 내 PC에서 `./scripts/fetch-assets.ps1` (Windows) 또는 `./scripts/fetch-assets.sh` 를 실행하세요.
+기존 서버가 해외 접속을 막고 있어 GitHub Actions에서는 받아지지 않습니다. 파일 목록은 `scripts/assets.txt` 에 있습니다.
 
 ## 내용 수정
 
