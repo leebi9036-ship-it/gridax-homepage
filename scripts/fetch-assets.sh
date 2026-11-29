@@ -7,6 +7,6 @@ grep -v '^#' scripts/assets.txt | while read -r src dest; do
   [ -z "${src:-}" ] && continue
   mkdir -p "$(dirname "$dest")"
   echo "↓ $src -> $dest"
-  curl -fsSL --retry 3 -o "$dest" "$BASE/$src"
+  curl -fSL --retry 3 --connect-timeout 20 --max-time 600 -o "$dest" "$BASE/$src"
 done
 echo "완료"
