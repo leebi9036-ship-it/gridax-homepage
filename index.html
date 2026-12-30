@@ -153,7 +153,8 @@
       <div class="contact-layout fade">
         <aside class="contact-map-column">
           <div class="map-frame">
-            <img class="map-image" src="assets/images/map.png" alt="회사 위치 안내 이미지">
+            <!-- 카카오맵 지도 퍼가기 (아래쪽 스크립트가 지도를 그립니다) -->
+            <div id="daumRoughmapContainer1798634586694" class="root_daum_roughmap root_daum_roughmap_landing"></div>
           </div>
         </aside>
         <div class="contact-form-column">
@@ -161,7 +162,7 @@
           <div class="contact-info-block">
             <p><span class="contact-info-label">TEL</span> <a href="tel:010-2997-3202">010-2997-3202</a></p>
             <p><span class="contact-info-label">E-mail</span> <a href="mailto:gridax25@gridax.co.kr">gridax25@gridax.co.kr</a></p>
-            <p><span class="contact-info-label">ADDRESS</span> 대구광역시 북구 동북로 35, 502호</p>
+            <p><span class="contact-info-label">ADDRESS</span> 경상북도 김천시 혁신1로 50, 5층 518호 (율곡동, 율곡스퀘어 KTX)</p>
           </div>
           <hr class="contact-form-divider">
           <form class="contact-form" id="contactForm">
@@ -207,7 +208,7 @@
         <li>대표이사 홍석철</li>
         <li>사업자등록번호 807-87-03791</li>
         <li>대표번호 </li>
-        <li>(41502) 대구광역시 북구 동북로 35, 502호</li>
+        <li>(39660) 경상북도 김천시 혁신1로 50, 5층 518호 (율곡동, 율곡스퀘어 KTX)</li>
       </ul>
     </section>
     <section>
@@ -231,5 +232,18 @@
 </div>
 
 <script src="js/main.js"></script>
+
+<!-- 카카오맵 지도 퍼가기: 회사 위치 -->
+<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+<script charset="UTF-8">
+  new daum.roughmap.Lander({
+    "timestamp": "1798634586694",
+    "key": "7mcfzou5dm6",
+    "mapWidth": "640",
+    "mapHeight": "560"
+  }).render();
+  // 지도 위에서 휠을 굴려도 지도 확대/축소 대신 페이지가 스크롤되게 합니다 (확대/축소는 +/- 버튼)
+  document.querySelector('.map-frame').addEventListener('wheel', function (e) { e.stopPropagation(); }, { capture: true, passive: true });
+</script>
 </body>
 </html>
