@@ -242,6 +242,8 @@
     "mapWidth": "640",
     "mapHeight": "560"
   }).render();
+  // 지도 위에서 휠을 굴려도 지도 확대/축소 대신 페이지가 스크롤되게 합니다 (확대/축소는 +/- 버튼)
+  document.querySelector('.map-frame').addEventListener('wheel', function (e) { e.stopPropagation(); }, { capture: true, passive: true });
 </script>
 </body>
 </html>
