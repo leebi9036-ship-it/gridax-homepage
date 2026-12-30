@@ -14,5 +14,4 @@ images/product-1775711781396-oij8ps.png  assets/images/partner-gimcheon.png
 images/product-1775711785013-nwxfg3.png  assets/images/partner-pohang.png
 images/product-1775711790617-nfmdo8.png  assets/images/partner-khug.png
 images/product-1775711793797-n41rd0.svg  assets/images/partner-koreha.svg
-images/product-1775712623466-0r2hd8.png  assets/images/map.png
 video-1775708157668-rxn0r2.mp4           assets/video/main.mp4
